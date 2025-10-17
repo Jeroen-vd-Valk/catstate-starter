@@ -16,7 +16,7 @@ public class Cat {
     public Cat(ImageView view, Label statusLabel) {
         this.view = view;
         this.statusLabel = statusLabel;
-        setState(new ExampleState()); // TODO: replace this with the sleeping state
+        setState(new SleepingState());
     }
 
     public void setState(CatState newState) {
